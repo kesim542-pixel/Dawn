@@ -1,0 +1,24 @@
+{
+  "name": "telegram-userbot-broadcaster",
+  "version": "2.0.0",
+  "description": "Professional multi-account Telegram userbot broadcaster for Ethiopian groups — Railway-ready",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "async-mutex": "^0.5.0",
+    "dotenv": "^16.4.5",
+    "md5": "^2.3.0",
+    "mongoose": "^9.4.1",
+    "node-telegram-bot-api": "^0.67.0",
+    "telegram": "^2.26.22",
+    "winston": "^3.19.0",
+    "winston-daily-rotate-file": "^5.0.0"
+  }
+}
